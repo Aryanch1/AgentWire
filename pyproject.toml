@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentwire"
+version = "1.0.0"
+description = "Typed events between any agent and any app"
+authors = [{ name = "Aryanmouli Cherupalli" }]
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+agentwire = "agentwire.cli:main"
+
+[tool.setuptools]
+packages = ["agentwire"]
